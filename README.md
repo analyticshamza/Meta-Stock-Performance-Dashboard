@@ -8,5 +8,5 @@ An interactive Tableau dashboard showing Meta’s daily stock performance for 20
 
   <img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/343e0538-4b0f-4f51-9fcd-97cfa22467bd" />
 
-**Tools Used:** Tableau, Excel  
+**Tools Used:** Tableau, Google Sheets  
 **Data Source:** Google Finance
